@@ -1,4 +1,7 @@
-[unit_tests.xlsx](https://github.com/user-attachments/files/17939353/unit_tests.xlsx)
+[unit_tests.xlsx](https://github.com/user-attachments/files/17939353/unit_tests.xlsx)\
+
+
+[video de validation](https://youtu.be/NprxXNfap6k)
 
 Tp 9
 
