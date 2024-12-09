@@ -1,4 +1,5 @@
-https://youtu.be/856N8-HZIzY
+[Video TP 7](https://youtu.be/856N8-HZIzY)
+[Video TP 9](https://youtu.be/mA3uSajuvi8)
 
 Tp 9
 
