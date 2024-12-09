@@ -1,4 +1,4 @@
-Video TP7[https://youtu.be/856N8-HZIzY]
+https://youtu.be/856N8-HZIzY
 
 Tp 9
 
