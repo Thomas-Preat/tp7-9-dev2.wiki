@@ -1,12 +1,7 @@
-[unit_tests.xlsx](https://github.com/user-attachments/files/17939353/unit_tests.xlsx)\
-
-
-[video de validation](https://youtu.be/NprxXNfap6k)
-
 Tp 9
 
 ---PREMIERS TESTS---
-5 tests lances, 5 rates, qq erreurs a prendre en compte
+5 tests rates, qq erreurs a prendre en compte
 
 
 ---DEUXIEMES TESTS---
